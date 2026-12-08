@@ -3,28 +3,28 @@
 class Bizcoder < Formula
   desc "Business AI coding agent"
   homepage "https://bizcoder.ai"
-  version "0.5.4"
+  version "0.5.5"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://registry.npmjs.org/bizcoder-darwin-arm64/-/bizcoder-darwin-arm64-0.5.4.tgz"
-      sha256 "1ed232d7a5ab2d1fed13810b9d09a0cf1c751dfeb75365a3dd53e2cf0728c38b"
+      url "https://registry.npmjs.org/bizcoder-darwin-arm64/-/bizcoder-darwin-arm64-0.5.5.tgz"
+      sha256 "2658721c12d569fa995eefca45468b529fd54faa9981e569f22b793300faba24"
     end
     on_intel do
-      url "https://registry.npmjs.org/bizcoder-darwin-x64/-/bizcoder-darwin-x64-0.5.4.tgz"
-      sha256 "6da5a9a51164b43b6630b69b0e43773d8461058275f6ff0bcb02da38e1dda118"
+      url "https://registry.npmjs.org/bizcoder-darwin-x64/-/bizcoder-darwin-x64-0.5.5.tgz"
+      sha256 "33915c44991bbab3ae6325f4ae2c7ff8d2ab0c12a850b59e73f827da7f580de7"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://registry.npmjs.org/bizcoder-linux-arm64/-/bizcoder-linux-arm64-0.5.4.tgz"
-      sha256 "36f18f2812ebba32cc277cd8baf7b94e25bc1ea05d9dd940c3707fcc38b41453"
+      url "https://registry.npmjs.org/bizcoder-linux-arm64/-/bizcoder-linux-arm64-0.5.5.tgz"
+      sha256 "080cc186037d9052248a922b4a9b02b5eaae62fe897e1c56a7b2899a43841f1e"
     end
     on_intel do
-      url "https://registry.npmjs.org/bizcoder-linux-x64/-/bizcoder-linux-x64-0.5.4.tgz"
-      sha256 "b56be187bd5732552bfb5d5207fe250a2ab221e014885dd6c36fa6f1bf717add"
+      url "https://registry.npmjs.org/bizcoder-linux-x64/-/bizcoder-linux-x64-0.5.5.tgz"
+      sha256 "bbe9149294265c0afc53b5355ffa783921c10cda5d00fcdc5c5544a7844ffec9"
     end
   end
 
